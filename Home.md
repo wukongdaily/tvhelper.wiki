@@ -1,8 +1,8 @@
-[![GitHub](https://img.shields.io/github/license/wukongdaily/gl-inet-onescript.svg?label=LICENSE&logo=github&logoColor=%20)](https://github.com/wukongdaily/gl-inet-onescript/blob/master/LICENSE)
-![GitHub Stars](https://img.shields.io/github/stars/wukongdaily/gl-inet-onescript.svg?style=flat&logo=appveyor&label=Stars&logo=github)
-![GitHub Forks](https://img.shields.io/github/forks/wukongdaily/gl-inet-onescript.svg?style=flat&logo=appveyor&label=Forks&logo=github)
+[![GitHub](https://img.shields.io/github/license/wukongdaily/tvhelper.svg?label=LICENSE&logo=github&logoColor=%20)](https://github.com/wukongdaily/tvhelper/blob/master/LICENSE)
+![GitHub Stars](https://img.shields.io/github/stars/wukongdaily/tvhelper.svg?style=flat&logo=appveyor&label=Stars&logo=github)
+![GitHub Forks](https://img.shields.io/github/forks/wukongdaily/tvhelper.svg?style=flat&logo=appveyor&label=Forks&logo=github)
 
-# Tips：How to Use SSH
+# Tips：如何使用SSH
 https://github.com/wukongdaily/HowToUseSSH
 
 # 遥控助手软路由版
