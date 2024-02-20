@@ -37,3 +37,9 @@ wget -O env.sh https://raw.githubusercontent.com/wukongdaily/tvhelper/master/she
 ```
 
 ***
+
+# 鸣谢
+### my-tv
+https://github.com/lizongying/my-tv
+### BBLL
+https://github.com/xiaye13579/BBLL
